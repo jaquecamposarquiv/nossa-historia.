@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#24172f">
+<title>Nossa história — 6 anos</title>
+<style>
+:root{--night:#21162d;--plum:#392341;--pink:#f3a9c6;--cream:#fff0df;--gold:#f7d88b;--mint:#a8d9c8}
+*{box-sizing:border-box}body{margin:0;background:var(--night);color:var(--cream);font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:14px;padding:11px 16px;background:var(--pink);color:#321d31;font-weight:750}
+button.secondary{background:#513957;color:var(--cream);border:1px solid #795a78}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px clamp(14px,4vw,36px);gap:10px}
+.brand{font-weight:800;letter-spacing:.04em}.wrap{max-width:980px;margin:auto;padding:10px 18px 42px}
+.hero,.panel{background:linear-gradient(145deg,#49304f,#2d2038);border:1px solid #684b68;border-radius:24px;padding:clamp(18px,4vw,34px);box-shadow:0 18px 60px #100b18aa}
+.hero{text-align:center;overflow:hidden;position:relative}.eyebrow{color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;font-weight:800}
+h1{font-family:Georgia,serif;font-size:clamp(2.4rem,8vw,5rem);line-height:1;margin:12px 0;color:#ffd9e7}
+.sub{max-width:600px;margin:0 auto 20px;color:#f4dce8;line-height:1.65}
+.pixel-scene{height:190px;margin:18px auto 22px;max-width:650px;position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(#5a456f 0%,#b46f91 62%,#f3b4a7 100%);image-rendering:pixelated}
+.star{position:absolute;color:#fff3ca;font-size:15px}.moon{position:absolute;right:15%;top:18px;font-size:42px;filter:drop-shadow(0 0 15px #ffe9a2)}
+.hill{position:absolute;bottom:-65px;width:120%;height:130px;left:-10%;background:#354b4d;border-radius:50% 50% 0 0}
+.hill.two{bottom:-90px;left:30%;background:#263b42}
+.couple{position:absolute;bottom:45px;left:50%;transform:translateX(-50%);display:flex;gap:12px;align-items:end;font-size:45px;filter:drop-shadow(3px 4px 0 #392341)}
+.pixel-heart{position:absolute;left:50%;top:26px;transform:translateX(-50%);color:#ffd5e5;font-size:24px;animation:float 2s ease-in-out infinite}
+@keyframes float{50%{transform:translate(-50%,-8px)}}
+.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:14px}
+.progress{height:8px;background:#21182b;border-radius:9px;overflow:hidden;margin:18px 0}.progress>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--gold));transition:width .3s}
+.topline{display:flex;justify-content:space-between;gap:12px;color:#eacddd;font-size:.9rem}
+.gamegrid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:16px}
+.scene-card{background:#302239;border:1px solid #684b68;border-radius:20px;padding:20px}
+.scene-title{font-family:Georgia,serif;color:#ffd9e7;font-size:1.8rem;margin:4px 0 10px}
+.story{line-height:1.75;color:#f4e5ed;white-space:pre-wrap}
+.choice{display:block;width:100%;text-align:left;margin:8px 0;background:#4a3551;color:#fff0df;border:1px solid #775977}
+.choice:hover{background:#644765}
+.photo-slot{border:1px dashed #a77a9b;border-radius:16px;min-height:130px;display:grid;place-items:center;color:#d9b8ce;margin:14px 0;padding:12px;text-align:center}
+.photo-slot img{max-width:100%;max-height:240px;border-radius:12px}
+.map{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:16px}
+.map button{min-height:78px;background:#3a2a43;color:#fce8f1;border:1px solid #755574;padding:8px;font-size:.85rem}
+.map button.locked{opacity:.42;cursor:not-allowed}.map button.current{outline:2px solid var(--gold)}
+.small{font-size:.82rem;color:#d9c2d3}.letter{font-family:Georgia,serif;font-size:1.12rem;line-height:1.9;color:#fff0df;background:#382840;padding:20px;border-radius:16px;white-space:pre-wrap}
+.editor{margin-top:18px}.editor details{background:#2e2137;border:1px solid #634965;border-radius:16px;padding:14px}.editor summary{cursor:pointer;font-weight:800;color:#ffd9e7}
+label{display:block;font-size:.85rem;color:#f0ccdd;margin:12px 0 5px}input,textarea{width:100%;background:#1e1627;color:#fff0df;border:1px solid #765775;border-radius:10px;padding:10px}textarea{min-height:90px;resize:vertical}
+footer{text-align:center;color:#bda8bb;font-size:.78rem;margin:22px 0}
+@media(min-width:760px){.gamegrid{grid-template-columns:1.15fr .85fr}.map{grid-template-columns:repeat(2,1fr)}}
+
+/* Cozy pixel-world art direction */
+.pixel-scene{height:230px;background:#8fc7b0;image-rendering:pixelated;border:5px solid #624d69;box-shadow:inset 0 0 0 4px #f6d7a7}
+.pixel-scene:before{content:"";position:absolute;inset:0;background:
+ linear-gradient(90deg,transparent 0 8%,#ffffff18 8% 9%,transparent 9% 100%),
+ repeating-linear-gradient(0deg,transparent 0 31px,#ffffff16 31px 33px),
+ repeating-linear-gradient(90deg,transparent 0 31px,#ffffff16 31px 33px);pointer-events:none}
+.pixel-scene .hill{height:95px;bottom:-35px;left:-5%;width:110%;border-radius:0;background:#6aab78;clip-path:polygon(0 40%,18% 12%,34% 36%,52% 0,71% 28%,88% 10%,100% 38%,100% 100%,0 100%)}
+.pixel-scene .hill.two{height:75px;bottom:-34px;left:0;width:100%;background:#4d8b68;clip-path:polygon(0 35%,20% 10%,40% 32%,62% 4%,82% 30%,100% 8%,100% 100%,0 100%)}
+.pixel-scene .couple{bottom:44px;gap:22px;font-size:0;filter:none;align-items:end}
+.pixel-person{position:relative;width:25px;height:48px;image-rendering:pixelated;filter:drop-shadow(3px 3px 0 #3a3850)}
+.pixel-person:before{content:"";position:absolute;left:4px;top:0;width:17px;height:16px;background:#f0c49e;box-shadow:0 -5px 0 2px #493044,0 -1px 0 4px #493044}
+.pixel-person:after{content:"";position:absolute;left:3px;top:17px;width:19px;height:18px;background:#7898b9;box-shadow:0 18px 0 -3px #493044,-3px 4px 0 -1px #f0c49e,3px 4px 0 -1px #f0c49e}
+.pixel-person.girl:before{background:#f0c49e;box-shadow:0 -6px 0 3px #29202d,0 -1px 0 5px #29202d}
+.pixel-person.girl:after{background:#c66b91;box-shadow:0 18px 0 -3px #493044,-3px 4px 0 -1px #f0c49e,3px 4px 0 -1px #f0c49e}
+.pixel-person span{position:absolute;z-index:2;top:7px;left:8px;width:3px;height:3px;background:#38283a;box-shadow:7px 0 #38283a}
+.pixel-heart{top:20px;text-shadow:2px 2px #8e536d}
+.scene-card{background:#3c5947;border-color:#78956c;box-shadow:inset 0 0 0 3px #263e37}
+.map button{background:#557a5e;border-color:#9eb58a;color:#fff4d8;border-radius:8px;box-shadow:inset 0 -4px #365744}
+.map button.current{outline:3px solid #f6d58d}
+.choice{background:#6a8c68;border-color:#a9c18d;color:#fff6df;border-radius:8px}
+.choice:hover{background:#789d74}
+button{border-radius:8px;box-shadow:0 4px 0 #8b5c78}
+button.secondary{border-radius:8px}
+body{background:#202e35}
+.hero,.panel{background:linear-gradient(145deg,#425e4d,#293e3b);border-color:#81966e}
+
+
+/* Personagens personalizados do casal */
+.pixel-person.boy:before{
+ background:
+  linear-gradient(#30232b 0 18%,transparent 18% 62%,#4b2d28 62% 100%),
+  linear-gradient(90deg,transparent 0 14%,#b87955 14% 86%,transparent 86%),
+  #b87955;
+ box-shadow:0 -4px 0 1px #30232b,0 0 0 0 transparent;
+}
+.pixel-person.boy:after{
+ background:#526b83;
+ box-shadow:0 18px 0 -3px #3a3037,-3px 4px 0 -1px #b87955,3px 4px 0 -1px #b87955;
+}
+.pixel-person.boy span{top:8px;left:8px;width:3px;height:3px;background:#241b20;box-shadow:7px 0 #241b20}
+.pixel-person.girl:before{
+ background:
+  linear-gradient(#29202b 0 22%,transparent 22% 100%),
+  linear-gradient(90deg,#29202b 0 15%,#f2c9ad 15% 85%,#29202b 85% 100%),
+  #f2c9ad;
+ box-shadow:0 -5px 0 3px #29202b,0 4px 0 -1px #29202b;
+}
+.pixel-person.girl:after{
+ background:#c66b91;
+ box-shadow:0 18px 0 -3px #493044,-3px 4px 0 -1px #f2c9ad,3px 4px 0 -1px #f2c9ad;
+}
+.pixel-person.girl span{top:8px;left:8px;width:3px;height:3px;background:#38283a;box-shadow:7px 0 #38283a}
+
+
+/* Sprite polish: inspired by the couple photo, rendered as original pixel characters */
+.pixel-person{width:34px;height:64px;transform:scale(1.08);transform-origin:bottom center;filter:drop-shadow(3px 4px 0 #33453d)}
+.pixel-person:before{left:5px;top:1px;width:24px;height:23px;border-radius:2px;background:#b87955;
+ box-shadow:
+  0 -5px 0 -1px #292027, 0 -2px 0 2px #292027,
+  -4px 1px 0 -1px #292027, 4px 1px 0 -1px #292027,
+  0 20px 0 -5px #70432f;
+}
+.pixel-person:after{left:3px;top:25px;width:28px;height:25px;background:#f0eee8;
+ box-shadow:
+  0 23px 0 -5px #34313a,
+  -5px 5px 0 -2px #b87955, 5px 5px 0 -2px #b87955,
+  -5px 25px 0 -3px #34313a, 5px 25px 0 -3px #34313a;
+}
+.pixel-person.boy:before{
+ background:
+  linear-gradient(180deg,#292027 0 19%,transparent 19% 60%,#513125 60% 100%),
+  linear-gradient(90deg,#292027 0 8%,#b87955 8% 92%,#292027 92% 100%);
+ box-shadow:0 -4px 0 1px #292027,0 -1px 0 3px #292027,-3px 5px 0 -1px #292027,3px 5px 0 -1px #292027;
+}
+.pixel-person.boy:after{
+ background:#f0eee8;
+ box-shadow:0 23px 0 -5px #34313a,-5px 5px 0 -2px #b87955,5px 5px 0 -2px #b87955,-5px 25px 0 -3px #34313a,5px 25px 0 -3px #34313a;
+}
+.pixel-person.boy span{top:10px;left:11px;width:3px;height:3px;background:#241b20;box-shadow:8px 0 #241b20,3px 7px 0 2px #503025,8px 7px 0 2px #503025}
+.pixel-person.girl:before{
+ background:
+  linear-gradient(180deg,#211b27 0 24%,transparent 24% 100%),
+  linear-gradient(90deg,#211b27 0 12%,#f2c9ad 12% 88%,#211b27 88% 100%);
+ box-shadow:
+  0 -5px 0 2px #211b27,0 -1px 0 5px #211b27,
+  -5px 8px 0 -1px #211b27,5px 8px 0 -1px #211b27,
+  -5px 17px 0 -1px #211b27,5px 17px 0 -1px #211b27;
+}
+.pixel-person.girl:after{
+ background:#24232c;
+ box-shadow:0 23px 0 -5px #39313a,-5px 5px 0 -2px #f2c9ad,5px 5px 0 -2px #f2c9ad,-5px 25px 0 -3px #39313a,5px 25px 0 -3px #39313a;
+}
+.pixel-person.girl span{top:10px;left:11px;width:3px;height:3px;background:#38283a;box-shadow:8px 0 #38283a,4px 7px 0 1px #b96d78}
+
+</style>
+</head>
+<body>
+<header><div class="brand">♡ NOSSA HISTÓRIA</div><button class="secondary" id="editToggle">Personalizar</button></header>
+<main class="wrap">
+<section id="welcome" class="hero">
+ <div class="eyebrow">Uma aventura feita de nós</div>
+ <h1 id="coverTitle">6 anos, infinitas lembranças.</h1>
+ <p class="sub" id="coverSub">Algumas histórias merecem ser vividas mais de uma vez. Esta é a nossa — e ainda está sendo escrita.</p>
+ <div class="pixel-scene" aria-label="Cenário romântico em pixel art">
+  <span class="star" style="left:12%;top:24%">✦</span><span class="star" style="left:27%;top:12%">·</span><span class="star" style="left:70%;top:38%">✧</span><span class="star" style="left:83%;top:15%">✦</span><span class="moon">☾</span><div class="pixel-heart">♥</div><div class="hill"></div><div class="hill two"></div><div style="position:absolute;left:12%;bottom:54px;font-size:30px">🌳</div><div style="position:absolute;right:13%;bottom:58px;font-size:27px">🌲</div><div style="position:absolute;bottom:0;left:43%;width:18%;height:48px;background:#c99b69;clip-path:polygon(30% 0,70% 0,100% 100%,0 100%)"></div><div class="couple"><div class="pixel-person boy"><span></span></div><div class="pixel-person girl"><span></span></div></div>
+ </div>
+ <div class="eyebrow" id="dateLine">01.01.2021 · 6 anos</div>
+ <div class="actions"><button id="startBtn">Começar nossa aventura ♥</button></div>
+ <p class="small">Dica: explore cada lugar e encontre as lembranças escondidas.</p>
+</section>
+<section id="game" hidden>
+ <div class="topline"><span id="stageCounter">Lugar 1 de 12</span><span id="heartCounter">♡ 0 lembranças</span></div>
+ <div class="progress"><i id="progressBar"></i></div>
+ <div class="gamegrid">
+  <article class="scene-card">
+   <div class="eyebrow" id="stageKicker">CAPÍTULO 01</div>
+   <h2 class="scene-title" id="stageTitle"></h2>
+   <div class="story" id="stageText"></div>
+   <div id="photoArea" class="photo-slot">📷<br>Uma foto especial pode morar aqui.<br><span class="small">Adicione uma imagem no painel Personalizar.</span></div>
+   <div id="interaction"></div>
+   <div class="actions" style="justify-content:flex-start"><button class="secondary" id="prevBtn">← Voltar</button><button id="nextBtn">Próximo lugar →</button></div>
+  </article>
+  <aside class="scene-card">
+   <div class="eyebrow">NOSSO MAPA</div><h3 style="margin:6px 0;color:#ffd9e7">12 pedacinhos da nossa história</h3>
+   <p class="small">Os lugares vão sendo revelados conforme você avança.</p>
+   <div class="map" id="map"></div>
+   <p class="small" style="margin-top:14px">Encontre o coração escondido de cada capítulo. ♥</p>
+  </aside>
+ </div>
+</section>
+<section id="ending" class="panel" hidden>
+ <div class="eyebrow">O nosso lugar favorito</div><h1 style="font-size:clamp(2.2rem,7vw,4rem);text-align:center">Até aqui, e além. ♥</h1>
+ <div class="pixel-scene"><span class="moon">☾</span><span class="star" style="left:20%;top:22%">✦</span><span class="star" style="left:78%;top:30%">✧</span><div class="hill"></div><div style="position:absolute;left:12%;bottom:54px;font-size:30px">🌳</div><div style="position:absolute;right:13%;bottom:58px;font-size:27px">🌲</div><div class="couple"><div class="pixel-person boy"><span></span></div><div class="pixel-person girl"><span></span></div></div><div class="pixel-heart">♥</div></div>
+ <p class="sub" id="endingIntro">Seis anos depois, eu ainda escolheria viver essa história com você.</p>
+ <div class="letter" id="finalLetter"></div>
+ <div class="actions"><button id="restartBtn">Reviver nossa história ↻</button></div>
+</section>
+<section class="editor" id="editor" hidden>
+ <details open><summary>✎ Painel de personalização — só seu</summary>
+ <p class="small">Os personagens estão representados em pixel art: ele com pele morena e barba; você com pele clara e franja. Edite os textos e, se quiser, adicione uma foto por capítulo. Ao terminar, clique em “Baixar meu presente pronto”. O arquivo baixado já leva suas alterações para o link que você publicar.</p>
+ <label>Título da capa</label><input id="eCoverTitle">
+ <label>Texto de abertura</label><textarea id="eCoverSub"></textarea>
+ <label>Data / frase curta</label><input id="eDate">
+ <div id="stageEditors"></div>
+ <label>Mensagem de encerramento</label><textarea id="eEnding"></textarea>
+ <label>Sua carta final</label><textarea id="eLetter" rows="8"></textarea>
+ <div class="actions"><button id="saveBtn">Aplicar alterações neste aparelho</button><button id="exportBtn">Baixar meu presente pronto</button><button class="secondary" id="resetBtn">Restaurar modelo</button></div>
+ <p class="small">Importante: as alterações aplicadas neste aparelho ficam salvas apenas neste navegador. Para publicar com tudo atualizado, use “Baixar meu presente pronto” e publique o HTML baixado.</p>
+ </details>
+</section>
+<footer>Feito com carinho, para uma história que continua. ♡</footer>
+</main>
+<script>
+const defaults = {
+ coverTitle:"6 anos, infinitas lembranças.",
+ coverSub:"Algumas histórias merecem ser vividas mais de uma vez. Esta é a nossa — e ainda está sendo escrita.",
+ dateLine:"01.01.2021 · 6 anos",
+ endingIntro:"Seis anos depois, eu ainda escolheria viver essa história com você.",
+ letter:"Meu amor,\n\nSeis anos. Quando penso em tudo o que vivemos, vejo que o mais bonito nunca foi apenas chegar até aqui, mas dividir o caminho com você. Obrigada por cada risada, cada abraço, cada aprendizado e por todos os pequenos momentos que fazem a nossa história ser só nossa.\n\nAinda temos tantos lugares para conhecer, sonhos para realizar e capítulos para escrever. Que a gente continue se escolhendo, cuidando um do outro e encontrando motivos para sorrir lado a lado.\n\nEu te amo. Feliz seis anos para nós. Que seja só o começo. ♥",
+ stages:[
+ ["Onde tudo começou","Toda história tem um primeiro capítulo. O nosso começou de um jeito que talvez nenhum de nós imaginasse — e, desde então, tanta coisa ganhou um novo significado.\n\nConte aqui como tudo começou e o que você sentiu naquele início.","Qual lembrança do começo faz você sorrir?"],
+ ["O primeiro encontro","Há momentos que parecem simples na hora, mas depois viram lembranças que a gente guarda com carinho. Este capítulo é sobre aquele frio na barriga e a vontade de descobrir o que viria depois.","O que você mais lembra daquele dia?"],
+ ["Nossas primeiras descobertas","Aos poucos, fomos descobrindo os gostos, manias, sonhos e jeitinhos um do outro. E foi assim, nas pequenas descobertas, que fomos construindo algo nosso.","Qual mania minha você já conhece de olhos fechados?"],
+ ["Risadas que são só nossas","Nem tudo precisa ser grandioso para ser inesquecível. Às vezes, basta uma piada boba, um olhar ou uma situação que só nós dois entendemos.","Qual foi uma das nossas situações mais engraçadas?"],
+ ["Nosso lugar no mundo","Com você, muitos lugares viraram especiais. Não é necessariamente sobre onde estamos, mas sobre estar junto e sentir que ali é um bom lugar para ficar.","Qual lugar tem a nossa cara?"],
+ ["Os dias difíceis","Uma história de verdade também tem dias difíceis. E cada desafio nos ensina sobre paciência, parceria, cuidado e sobre continuar caminhando lado a lado.","O que você aprendeu sobre nós ao longo do caminho?"],
+ ["Pequenos gestos, grande amor","O amor também mora nos detalhes: nas mensagens, no cuidado, na companhia e nas coisas simples que talvez passem despercebidas, mas fazem diferença.","Qual pequeno gesto meu significa muito para você?"],
+ ["Nossas tradições","Existem hábitos, brincadeiras e momentos que foram se tornando nossos. São pequenas tradições que fazem a vida a dois ter um sabor especial.","Qual costume nosso você nunca quer perder?"],
+ ["Sonhos compartilhados","Ainda existe tanto para viver. Planos, lugares, conquistas e sonhos que ficam mais bonitos quando imaginamos um ao lado do outro.","Qual sonho você quer realizar comigo?"],
+ ["Seis anos de nós","Seis anos não cabem em algumas linhas. São fases, mudanças, aprendizados, alegrias e milhares de instantes que formam a nossa história.","Se pudesse resumir esses seis anos em uma palavra, qual seria?"],
+ ["O que ainda vamos viver","Este não é um capítulo de despedida. É uma pausa bonita para olhar para trás, agradecer e lembrar que ainda temos muitas páginas em branco pela frente.","Que promessa bonita você faria para o nosso futuro?"],
+ ["Nosso para sempre começa hoje","Chegamos ao último lugar do mapa, mas não ao fim da história. Obrigada por caminhar comigo até aqui. O próximo capítulo continua sendo escrito por nós dois.","Pronto para encontrar sua pessoa favorita no mirante?"]
+ ],
+ photos:Array(12).fill("")
+};
+let data=structuredClone(defaults),stage=0,found=new Set();
+const $=id=>document.getElementById(id);
+function renderMap(){ $("map").innerHTML="";data.stages.forEach((s,i)=>{let b=document.createElement("button");b.className=(i>stage?"locked ":"")+(i===stage?"current":"");b.disabled=i>stage;b.innerHTML=`${i+1<10?"0":""}${i+1}<br>${s[0]}`;b.onclick=()=>{stage=i;renderStage()};$("map").append(b)})}
+function renderStage(){
+ const s=data.stages[stage];$("stageCounter").textContent=`Lugar ${stage+1} de 12`;$("stageKicker").textContent=`CAPÍTULO ${String(stage+1).padStart(2,"0")}`;$("stageTitle").textContent=s[0];$("stageText").textContent=s[1];$("progressBar").style.width=((stage+1)/12*100)+"%";$("heartCounter").textContent=`♡ ${found.size} lembranças`;
+ $("prevBtn").disabled=stage===0;$("nextBtn").textContent=stage===11?"Chegar ao mirante ♥":"Próximo lugar →";
+ const photo=data.photos[stage];$("photoArea").innerHTML=photo?`<img src="${photo}" alt="Foto da nossa lembrança">`:`📷<br>Uma foto especial pode morar aqui.<br><span class="small">Adicione uma imagem no painel Personalizar.</span>`;
+ $("interaction").innerHTML=`<button class="choice" id="heartBtn">${found.has(stage)?"♥ Lembrança encontrada":"♡ Encontrar coração escondido"}</button><p class="small">${s[2]}</p>`;
+ $("heartBtn").onclick=()=>{found.add(stage);$("heartBtn").textContent="♥ Lembrança encontrada";$("heartCounter").textContent=`♡ ${found.size} lembranças`};
+ renderMap();
+}
+function start(){ $("welcome").hidden=true;$("ending").hidden=true;$("game").hidden=false;stage=0;renderStage();window.scrollTo({top:0,behavior:"smooth"})}
+function showEnd(){$("game").hidden=true;$("ending").hidden=false;$("endingIntro").textContent=data.endingIntro;$("finalLetter").textContent=data.letter;window.scrollTo({top:0,behavior:"smooth"})}
+function fillEditor(){
+ $("eCoverTitle").value=data.coverTitle;$("eCoverSub").value=data.coverSub;$("eDate").value=data.dateLine;$("eEnding").value=data.endingIntro;$("eLetter").value=data.letter;
+ $("stageEditors").innerHTML="";
+ data.stages.forEach((s,i)=>{let d=document.createElement("details");d.innerHTML=`<summary>Capítulo ${String(i+1).padStart(2,"0")} — ${s[0]}</summary><label>Título</label><input data-title="${i}"><label>Texto da história</label><textarea data-text="${i}"></textarea><label>Pergunta / interação</label><input data-question="${i}"><label>Foto (opcional)</label><input type="file" accept="image/*" data-photo="${i}"><div class="small" data-preview="${i}"></div>`;$("stageEditors").append(d);d.querySelector(`[data-title="${i}"]`).value=s[0];d.querySelector(`[data-text="${i}"]`).value=s[1];d.querySelector(`[data-question="${i}"]`).value=s[2];if(data.photos[i])d.querySelector(`[data-preview="${i}"]`).textContent="Foto adicionada ✓";});
+}
+function applyEditor(){
+ data.coverTitle=$("eCoverTitle").value;data.coverSub=$("eCoverSub").value;data.dateLine=$("eDate").value;data.endingIntro=$("eEnding").value;data.letter=$("eLetter").value;
+ data.stages.forEach((s,i)=>{s[0]=document.querySelector(`[data-title="${i}"]`).value;s[1]=document.querySelector(`[data-text="${i}"]`).value;s[2]=document.querySelector(`[data-question="${i}"]`).value});
+ $("coverTitle").textContent=data.coverTitle;$("coverSub").textContent=data.coverSub;$("dateLine").textContent=data.dateLine;
+ if(!$("game").hidden)renderStage();if(!$("ending").hidden)showEnd();
+}
+$("startBtn").onclick=start;$("nextBtn").onclick=()=>{if(stage===11)showEnd();else{stage++;renderStage()}};$("prevBtn").onclick=()=>{if(stage>0){stage--;renderStage()}};
+$("restartBtn").onclick=()=>{found.clear();$("ending").hidden=true;$("welcome").hidden=false;window.scrollTo({top:0,behavior:"smooth"})};
+$("editToggle").onclick=()=>{$("editor").hidden=!$("editor").hidden;if(!$("editor").hidden)fillEditor();$("editor").scrollIntoView({behavior:"smooth",block:"start"})};
+$("saveBtn").onclick=()=>{applyEditor();alert("Alterações aplicadas neste aparelho! Para publicar, baixe o presente pronto.")};
+$("resetBtn").onclick=()=>{if(confirm("Restaurar todos os textos do modelo?")){data=structuredClone(defaults);fillEditor();applyEditor()}};
+document.addEventListener("change",e=>{if(e.target.matches('input[type="file"][data-photo]')){let i=+e.target.dataset.photo,f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{data.photos[i]=r.result;e.target.parentElement.querySelector(`[data-preview="${i}"]`).textContent="Foto adicionada ✓"};r.readAsDataURL(f)}});
+$("exportBtn").onclick=()=>{applyEditor();const source=document.documentElement.outerHTML;const payload=JSON.stringify(data).replace(/</g,"\\u003c");const patched=source.replace("let data=structuredClone(defaults),stage=0,found=new Set();",`let data=${payload},stage=0,found=new Set();`);const blob=new Blob(["<!doctype html>\n"+patched],{type:"text/html;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="nossa-historia-presente.html";a.click();URL.revokeObjectURL(a.href)};
+</script>
+</body></html>
